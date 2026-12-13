@@ -4,7 +4,7 @@ Eine ansehbare Demo des Shopify-Themes **„Only Bubatz — Session 2026“**: V
 
 ## Demo ansehen
 
-**https://celuanw-cmyk.github.io/only-bubatz-demo/**
+**https://celuanw-cmyk.github.io/only-bubatz/**
 
 Einfach den Link öffnen, am PC oder Handy. Alternativ: **Code → Download ZIP**, entpacken, `index.html` doppelklicken.
 
